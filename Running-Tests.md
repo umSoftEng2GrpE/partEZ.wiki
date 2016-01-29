@@ -16,9 +16,9 @@ When the application runs unit tests, it switches to sqlite so that it can store
 
 Here is the documentation used for the database tests:
 
-### Additional Documentaton
-
 https://laravel.com/docs/5.2/testing#working-with-databases
+
+### Additional Documentaton
 
 Note, taking a look at the unit tests might give a good idea about how to access data objects in Laravel. For more about this, take a look at: 
 
