@@ -1,1 +1,1 @@
-### Check out some documentation in the menu over on your right!!
+Welcome to the partEz wiki!! This is where you can find some basic stuff about the Laraval framework and additional things that might help you to understand this project a little more. 
