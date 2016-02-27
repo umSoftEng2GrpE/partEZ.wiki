@@ -1,3 +1,12 @@
+# Running the Selenium Tests
+
+type this before running the selenium tests:
+
+    php artisan migrate:refresh --seed
+
+We will eventually automate this, but for the time being, the tests expect a freshly seeded database.
+
+
 # Running the unit tests
 
 From the project directory, type:
